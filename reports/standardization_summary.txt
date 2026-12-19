@@ -1,0 +1,76 @@
+======================================================================
+MUMBAI URBAN INTELLIGENCE - STEP 2: STANDARDIZATION SUMMARY
+======================================================================
+Files processed: 66/66
+Total standardized columns: 33
+
+Standardized Column Names:
+2017, 2023, ambient_temp_c, barometric_pressure_mmhg, benzene, city, co, eth_benzene_g_m, humidity_pct, mp_xylene_g_m, nh3, no, no2, nox, o_xylene_g_m, ozone, pm10, pm2_5, rf_mm, so2, source_file, sr_w_mt2, state, station, station_id, timestamp, toluene, tot_rf_mm, vertical_wind_speed_ms, wind_dir_deg, wind_speed_ms, xylene, year
+
+Per-File Summary:
+  - 02b12e40-79ac-46c2-bf4c-1409177d1892.csv | rows=1831 | cols=4 | stations=unknown_station
+  - 06e49de9-cbf3-41f6-bd3b-8f6b1eb6cdd4.csv | rows=1833 | cols=4 | stations=unknown_station
+  - 0857bf9c-49f3-42af-be09-ff2cef6e62bd.csv | rows=1325 | cols=4 | stations=unknown_station
+  - 09e5424c-f0b0-4a79-82b4-e2d91bc6ee0e.csv | rows=77 | cols=4 | stations=unknown_station
+  - 115d23c4-9511-4efe-83a9-59852805ad49.csv | rows=1326 | cols=4 | stations=unknown_station
+  - 18b42311-0ecd-47d9-890a-14332f7bf851.csv | rows=1840 | cols=4 | stations=unknown_station
+  - 2552d10e-d991-4337-867c-73903276b803.csv | rows=1306 | cols=4 | stations=unknown_station
+  - 2c1eec00-1e00-4f65-9a86-84fa08990711.csv | rows=224 | cols=4 | stations=unknown_station
+  - 396354b8-a05d-4e54-8ddf-763752130e03.csv | rows=1325 | cols=4 | stations=unknown_station
+  - 464eca7f-863a-4aef-a738-cdc6aa71d8d5.csv | rows=1335 | cols=4 | stations=unknown_station
+  - 489677b3-d948-4604-a3ac-a66ca4f21c06.csv | rows=1855 | cols=4 | stations=unknown_station
+  - 4f962463-514a-4257-a4e7-e69c7dfed0a8.csv | rows=78 | cols=4 | stations=unknown_station
+  - 56c9f469-86ff-4516-bee9-b7cccd99b248.csv | rows=1855 | cols=4 | stations=unknown_station
+  - 59d25f27-7bca-46fe-be44-4bde29d93f95.csv | rows=1325 | cols=4 | stations=unknown_station
+  - 611ba8d0-1102-4ce2-9f22-f17e96182a11.csv | rows=1326 | cols=4 | stations=unknown_station
+  - 6c059e9b-361b-4ec1-8558-88eebac373bb.csv | rows=1306 | cols=4 | stations=unknown_station
+  - 75558c18-1c67-4d34-aed4-d40635fb3091.csv | rows=224 | cols=4 | stations=unknown_station
+  - 76010362-b7b7-4907-a382-22ea185eb5b8.csv | rows=1861 | cols=4 | stations=unknown_station
+  - 7a22d21b-2533-4d8e-851b-3a5182fff59b.csv | rows=1844 | cols=4 | stations=unknown_station
+  - 81dd5bee-5c82-451a-84ba-231b5248ae10.csv | rows=1326 | cols=4 | stations=unknown_station
+  - 8c85cdb2-b739-4265-a9c5-ce50e5700f40.csv | rows=1326 | cols=4 | stations=unknown_station
+  - b059b226-984e-489f-9803-d2b3c97e1614.csv | rows=76 | cols=4 | stations=unknown_station
+  - b742ec18-ee79-4fe7-b302-8db91bfae9f3.csv | rows=225 | cols=4 | stations=unknown_station
+  - c9f6f9b6-7ae8-4ef5-9a51-7bdfb387394c (1).csv | rows=2704 | cols=4 | stations=unknown_station
+  - c9f6f9b6-7ae8-4ef5-9a51-7bdfb387394c.csv | rows=2704 | cols=4 | stations=unknown_station
+  - d1c2160e-c646-425b-a334-8f3999111a6e.csv | rows=1855 | cols=4 | stations=unknown_station
+  - df3ea324-5b2f-4fff-be04-6f6d7101ea4d.csv | rows=1326 | cols=4 | stations=unknown_station
+  - e694b4a1-3112-489a-8280-e12508ad1744.csv | rows=1840 | cols=4 | stations=unknown_station
+  - ea61c218-358d-4761-95d5-be2e02e01bc6.csv | rows=80 | cols=4 | stations=unknown_station
+  - fa5b276a-31f8-4632-9aa6-ce4cf0bff7b8.csv | rows=76 | cols=4 | stations=unknown_station
+  - mum-bandra-kurla-complex-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Bandra Kurla Complex, Mumbai - IITM, unknown_station
+  - mum-bandra-kurla-complex-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Bandra Kurla Complex, Mumbai - MPCB, unknown_station
+  - mum-bandra-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Bandra, Mumbai - MPCB, unknown_station
+  - mum-borivali-east-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Borivali East, Mumbai - IITM, unknown_station
+  - mum-borivali-east-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Borivali East, Mumbai - MPCB, unknown_station
+  - mum-byculla-bmc-2024-25.csv | rows=70177 | cols=30 | stations=Byculla, Mumbai - BMC, unknown_station
+  - mum-chakala-andheri-east-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Chakala-Andheri East, Mumbai - IITM, unknown_station
+  - mum-chembur-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Chembur, Mumbai - MPCB, unknown_station
+  - mum-chhatrapati-shivaji-intl-2024-25.csv | rows=70177 | cols=30 | stations=Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB, unknown_station
+  - mum-colaba-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Colaba, Mumbai - MPCB, unknown_station
+  - mum-deonar-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Deonar, Mumbai - IITM, unknown_station
+  - mum-kandivali-east-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Kandivali East, Mumbai - MPCB, unknown_station
+  - mum-kandivali-west-bmc-2024-25.csv | rows=70177 | cols=30 | stations=Kandivali West, Mumbai - BMC, unknown_station
+  - mum-kherwadi_bandra-east-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Kherwadi_Bandra East, Mumbai - MPCB, unknown_station
+  - mum-khindipada-bhandup-west-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Khindipada-Bhandup West, Mumbai - IITM, unknown_station
+  - mum-kurla-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Kurla, Mumbai - MPCB, unknown_station
+  - mum-malad-west-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Malad West, Mumbai - IITM, unknown_station
+  - mum-mazgaon-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Mazgaon, Mumbai - IITM, unknown_station
+  - mum-mindspace-malad-west-mpcb-2024-25 - Copy.csv | rows=70177 | cols=30 | stations=Mindspace-Malad West, Mumbai - MPCB, unknown_station
+  - mum-mindspace-malad-west-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Mindspace-Malad West, Mumbai - MPCB, unknown_station
+  - mum-mulund-west-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Mulund West, Mumbai - MPCB, unknown_station
+  - mum-navy-nagar-colaba-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Navy Nagar-Colaba, Mumbai - IITM, unknown_station
+  - mum-powai-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Powai, Mumbai - MPCB, unknown_station
+  - mum-sewri-bmc-2024-25.csv | rows=70177 | cols=30 | stations=Sewri, Mumbai - BMC, unknown_station
+  - mum-shivaji-nagar-bmc-2024-25 - Copy.csv | rows=70177 | cols=30 | stations=Shivaji Nagar, Mumbai - BMC, unknown_station
+  - mum-shivaji-nagar-bmc-2024-25.csv | rows=70177 | cols=30 | stations=Shivaji Nagar, Mumbai - BMC, unknown_station
+  - mum-siddharth-nagar-worli-iitm-2024-25 - Copy.csv | rows=70177 | cols=30 | stations=Siddharth Nagar-Worli, Mumbai - IITM, unknown_station
+  - mum-siddharth-nagar-worli-iitm-2024-25.csv | rows=70177 | cols=30 | stations=Siddharth Nagar-Worli, Mumbai - IITM, unknown_station
+  - mum-sion-mpcb-2024-25 - Copy.csv | rows=70177 | cols=30 | stations=Sion, Mumbai - MPCB, unknown_station
+  - mum-sion-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Sion, Mumbai - MPCB, unknown_station
+  - mum-vasai-west-mpcb-2024-25 - Copy.csv | rows=70177 | cols=30 | stations=Vasai West, Mumbai - MPCB, unknown_station
+  - mum-vasai-west-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Vasai West, Mumbai - MPCB, unknown_station
+  - mum-vile-parle-west-mpcb-2024-25 - Copy.csv | rows=70177 | cols=30 | stations=Vile Parle West, Mumbai - MPCB, unknown_station
+  - mum-vile-parle-west-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Vile Parle West, Mumbai - MPCB, unknown_station
+  - mum-worli-mpcb-2024-25 - Copy.csv | rows=70177 | cols=30 | stations=Worli, Mumbai - MPCB, unknown_station
+  - mum-worli-mpcb-2024-25.csv | rows=70177 | cols=30 | stations=Worli, Mumbai - MPCB, unknown_station

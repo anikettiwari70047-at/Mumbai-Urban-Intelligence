@@ -1,0 +1,5 @@
+pm25_tier,reading_count,pct_share
+Low (<= 30),1043304,54.02
+Moderate (30.01 - 60),588570,30.48
+Elevated (60.01 - 100),255410,13.23
+High (> 100),43982,2.28

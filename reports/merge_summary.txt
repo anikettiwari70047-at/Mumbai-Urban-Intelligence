@@ -1,0 +1,37 @@
+======================================================================
+MUMBAI URBAN INTELLIGENCE - STEP 3: DATASET MERGE SUMMARY
+======================================================================
+Standardized files merged: 66
+Total merged rows: 2,564,006
+Total merged columns: 33
+Output file: data\processed\mumbai_air_quality_merged.csv
+
+Columns in Merged Dataset:
+timestamp, station, city, year, source_file, 2017, 2023, station_id, state, pm2_5, pm10, no, no2, nox, nh3, so2, co, ozone, benzene, toluene, xylene, o_xylene_g_m, eth_benzene_g_m, mp_xylene_g_m, ambient_temp_c, humidity_pct, wind_speed_ms, wind_dir_deg, rf_mm, tot_rf_mm, sr_w_mt2, barometric_pressure_mmhg, vertical_wind_speed_ms
+
+Rows per Station (Top 25):
+  - Mindspace-Malad West, Mumbai - MPCB: 140,352
+  - Shivaji Nagar, Mumbai - BMC: 140,352
+  - Siddharth Nagar-Worli, Mumbai - IITM: 140,352
+  - Sion, Mumbai - MPCB: 140,352
+  - Vasai West, Mumbai - MPCB: 140,352
+  - Vile Parle West, Mumbai - MPCB: 140,352
+  - Worli, Mumbai - MPCB: 140,352
+  - Bandra Kurla Complex, Mumbai - IITM: 70,176
+  - Bandra Kurla Complex, Mumbai - MPCB: 70,176
+  - Bandra, Mumbai - MPCB: 70,176
+  - Borivali East, Mumbai - IITM: 70,176
+  - Borivali East, Mumbai - MPCB: 70,176
+  - Byculla, Mumbai - BMC: 70,176
+  - Chakala-Andheri East, Mumbai - IITM: 70,176
+  - Chembur, Mumbai - MPCB: 70,176
+  - Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB: 70,176
+  - Colaba, Mumbai - MPCB: 70,176
+  - Deonar, Mumbai - IITM: 70,176
+  - Kandivali East, Mumbai - MPCB: 70,176
+  - Kandivali West, Mumbai - BMC: 70,176
+  - Kherwadi_Bandra East, Mumbai - MPCB: 70,176
+  - Khindipada-Bhandup West, Mumbai - IITM: 70,176
+  - Kurla, Mumbai - MPCB: 70,176
+  - Malad West, Mumbai - IITM: 70,176
+  - Mazgaon, Mumbai - IITM: 70,176
